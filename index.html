@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cloudvoice Productions — Elden Hu</title>
 <meta name="description" content="Elden (Haoran) Hu. Computer science and mathematics at Rice University. Projects, writing, and a collection of things I love.">
+<link rel="alternate" hreflang="zh-Hans" href="https://cvphal.com/zh/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -42,6 +43,9 @@
   a:hover { text-decoration-color: var(--ink); }
 
   header { margin-bottom: 56px; }
+  .topline { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .lang { font-size: 14px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .lang:hover { color: var(--ink); }
   .wordmark {
     display: inline-block;
     font-family: "Cormorant Garamond", Georgia, serif;
@@ -91,7 +95,10 @@
 <main>
 
   <header>
-    <a class="wordmark" href="/">CLOUDVOICE PRODUCTIONS</a>
+    <div class="topline">
+      <a class="wordmark" href="/">CLOUDVOICE PRODUCTIONS</a>
+      <a class="lang" href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </div>
     <nav aria-label="Sections">
       <a href="#projects">Projects</a>
       <a href="#writing">Writing</a>
@@ -101,7 +108,7 @@
   </header>
 
   <section>
-    <p>I'm Elden (Haoran) Hu. I study computer science and mathematics at Rice University.</p>
+    <p>I'm <a href="https://www.linkedin.com/in/eldenhu/">Elden (Haoran) Hu</a>. I study computer science and mathematics at Rice University.</p>
     <p>This is where I keep the things I make, the things I write, and the things I love.</p>
   </section>
 
@@ -134,6 +141,7 @@
     <span>© 2026 Cloudvoice Productions</span>
     <span class="links">
       <a href="https://github.com/CVPHAL">GitHub</a>
+      <a href="https://www.linkedin.com/in/eldenhu/">LinkedIn</a>
     </span>
   </footer>
 
