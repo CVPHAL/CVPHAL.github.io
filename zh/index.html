@@ -3,107 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>雲聲製作 Cloudvoice Productions — 胡皓然</title>
-<meta name="description" content="胡皓然（Elden），莱斯大学计算机科学与数学专业。项目、写作，以及我喜欢的东西。">
+<title>CVP | 首页</title>
+<meta name="description" content="胡皓然（Elden），莱斯大学计算机科学与数学专业。">
 <link rel="alternate" hreflang="en" href="https://cvphal.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #FBFAF7;
-    --ink: #1A1A1A;
-    --muted: #6B665E;
-    --rule: #E4E0D8;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #151514;
-      --ink: #ECE9E3;
-      --muted: #A09A90;
-      --rule: #2E2D2A;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Source Serif 4", "Noto Serif SC", "Songti SC", serif;
-    font-size: 18px;
-    line-height: 1.8;
-  }
-  main {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 64px 24px 48px;
-  }
-  a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 3px; }
-  a:hover { text-decoration-color: var(--ink); }
-
-  header { margin-bottom: 56px; }
-  .topline { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-  .lang { font-size: 14px; color: var(--muted); text-decoration: none; white-space: nowrap; }
-  .lang:hover { color: var(--ink); }
-  .wordmark {
-    display: inline-block;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 600;
-    font-size: 22px;
-    letter-spacing: 0.14em;
-    text-decoration: none;
-    line-height: 1.2;
-  }
-  nav { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
-  nav a { color: var(--muted); text-decoration: none; }
-  nav a:hover { color: var(--ink); }
-
-  section { margin-bottom: 48px; }
-  h2 {
-    margin: 0 0 14px;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  p { margin: 0 0 14px; }
-  .empty { color: var(--muted); }
-
-  ul.list { list-style: none; margin: 0; padding: 0; }
-  ul.list li { padding: 10px 0; border-top: 1px solid var(--rule); }
-  ul.list li:last-child { border-bottom: 1px solid var(--rule); }
-  .item-title { font-weight: 600; }
-  .item-note { display: block; color: var(--muted); font-size: 16px; }
-
-  footer {
-    margin-top: 72px;
-    padding-top: 20px;
-    border-top: 1px solid var(--rule);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 8px 24px;
-    font-size: 14px;
-    color: var(--muted);
-  }
-  footer .links { display: flex; gap: 18px; }
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main>
 
   <header>
     <div class="topline">
-      <a class="wordmark" href="/">CLOUDVOICE PRODUCTIONS</a>
+      <a class="wordmark" href="/zh/">CLOUDVOICE PRODUCTIONS</a>
       <a class="lang" href="/" lang="en" hreflang="en">English</a>
     </div>
     <nav aria-label="栏目">
-      <a href="#projects">项目</a>
-      <a href="#writing">写作</a>
-      <a href="#collection">收藏</a>
-      <a href="#about">关于</a>
+      <a href="/zh/projects">项目</a>
+      <a href="/zh/writing">写作</a>
+      <a href="/zh/collection">收藏</a>
+      <a href="/zh/about">关于</a>
     </nav>
   </header>
 
@@ -112,8 +32,8 @@
     <p>这里存放我做的东西、写的东西，和我喜欢的东西。</p>
   </section>
 
-  <section id="projects">
-    <h2>项目</h2>
+  <section>
+    <h2><a href="/zh/projects">项目</a></h2>
     <ul class="list">
       <li>
         <a class="item-title" href="https://github.com/CVPHAL/CVPHAL.github.io">cvphal.com</a>
@@ -122,18 +42,18 @@
     </ul>
   </section>
 
-  <section id="writing">
-    <h2>写作</h2>
+  <section>
+    <h2><a href="/zh/writing">写作</a></h2>
     <p class="empty">随笔与笔记，即将上线。</p>
   </section>
 
-  <section id="collection">
-    <h2>收藏</h2>
+  <section>
+    <h2><a href="/zh/collection">收藏</a></h2>
     <p class="empty">那些我反复回味的音乐、游戏、书和电影。即将上线。</p>
   </section>
 
-  <section id="about">
-    <h2>关于</h2>
+  <section>
+    <h2><a href="/zh/about">关于</a></h2>
     <p><strong>雲聲製作</strong>（Cloudvoice Productions）是我的个人工作室，也是我所有项目的归属地。一个人的工作室，也是工作室。</p>
     <p>名字来自贵州的云——据我们所知，它们从未发出过声音。</p>
   </section>
