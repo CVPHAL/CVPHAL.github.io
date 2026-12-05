@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudvoice Productions — Elden Hu</title>
+<meta name="description" content="Elden (Haoran) Hu. Computer science and mathematics at Rice University. Projects, writing, and a collection of things I love.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FBFAF7;
+    --ink: #1A1A1A;
+    --muted: #6B665E;
+    --rule: #E4E0D8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514;
+      --ink: #ECE9E3;
+      --muted: #A09A90;
+      --rule: #2E2D2A;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+  }
+  a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+
+  header { margin-bottom: 56px; }
+  .wordmark {
+    display: inline-block;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: 0.14em;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  nav { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--ink); }
+
+  section { margin-bottom: 48px; }
+  h2 {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  p { margin: 0 0 14px; }
+  .empty { color: var(--muted); font-style: italic; }
+
+  ul.list { list-style: none; margin: 0; padding: 0; }
+  ul.list li { padding: 10px 0; border-top: 1px solid var(--rule); }
+  ul.list li:last-child { border-bottom: 1px solid var(--rule); }
+  .item-title { font-weight: 600; }
+  .item-note { display: block; color: var(--muted); font-size: 16px; }
+
+  footer {
+    margin-top: 72px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  footer .links { display: flex; gap: 18px; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <a class="wordmark" href="/">CLOUDVOICE PRODUCTIONS</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section>
+    <p>I'm Elden (Haoran) Hu. I study computer science and mathematics at Rice University.</p>
+    <p>This is where I keep the things I make, the things I write, and the things I love.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="list">
+      <li>
+        <a class="item-title" href="https://github.com/CVPHAL/CVPHAL.github.io">cvphal.com</a>
+        <span class="item-note">This site. Hand-written HTML and CSS, no frameworks.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="writing">
+    <h2>Writing</h2>
+    <p class="empty">Essays and notes, soon.</p>
+  </section>
+
+  <section id="collection">
+    <h2>Collection</h2>
+    <p class="empty">Music, games, books and films I keep coming back to. Soon.</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Cloudvoice Productions is the name I put on my work. It is named after the clouds over Guizhou — which, as far as anyone knows, have never made a sound.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Cloudvoice Productions</span>
+    <span class="links">
+      <a href="https://github.com/CVPHAL">GitHub</a>
+    </span>
+  </footer>
+
+</main>
+</body>
+</html>
